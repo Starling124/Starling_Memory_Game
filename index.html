@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Starling • Memória Geek</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo">✦</div>
+        <div><strong>Starling</strong><small>Desenvolvimento de Sistemas</small></div>
+      </div>
+      <div class="badge">FEIRA DE PROFISSÕES • 2026</div>
+    </div>
+
+    <section class="hero">
+      <div class="kicker">Projeto interativo</div>
+      <h1>🧠 Memória Geek</h1>
+      <p>Encontre os pares e descubra tecnologias que você pode aprender no curso de Desenvolvimento de Sistemas.</p>
+    </section>
+
+    <div class="controls">
+      <div class="stat">⏱️ <span id="time">0</span>s</div>
+      <div class="stat">🎯 <span id="moves">0</span> tentativas</div>
+      <div class="stat">🏆 <span id="best">--</span></div>
+      <label class="control">Nível:
+        <select id="difficulty">
+          <option value="easy">🟢 Fácil • 6 pares</option>
+          <option value="medium" selected>🟡 Médio • 8 pares</option>
+          <option value="hard">🔴 Difícil • 12 pares</option>
+        </select>
+      </label>
+      <button class="primary" id="newGame">↻ Novo jogo</button>
+    </div>
+
+    <div id="message" class="message">Encontre todos os pares para vencer!</div>
+    <main id="game" class="game"></main>
+
+    <section class="arcade-panel">
+      <div class="arcade-title">
+        <h3>🏆 Hall da Fama</h3>
+        <span>ARCADE • TOP 5</span>
+      </div>
+      <div id="scores" class="scores"></div>
+      <div class="name-form">
+        <input id="playerName" maxlength="12" placeholder="Digite seu nome (até 12 caracteres)" autocomplete="off">
+        <button class="primary" id="saveScore">💾 Salvar meu recorde</button>
+      </div>
+      <div class="record-note">Os recordes ficam salvos neste navegador e separados por nível.</div>
+    </section>
+
+    <div class="bottom">
+      <span>💡 Memorize as posições e tente fazer o menor número de tentativas.</span>
+      <span class="brandmark">STARLING • MADE FOR THE WEB</span>
+    </div>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <div class="modal-logo">⭐</div>
+      <div class="kicker">Starling Arcade</div>
+      <h2 id="modalTitle">Parabéns!</h2>
+      <p id="modalText">Você encontrou todos os pares.</p>
+      <div class="result">
+        <div>Tempo<b id="finalTime">0s</b></div>
+        <div>Tentativas<b id="finalMoves">0</b></div>
+      </div>
+      <div class="name-form" id="modalNameForm">
+        <input id="modalName" maxlength="12" placeholder="SEU NOME" autocomplete="off">
+        <button class="primary" id="modalSave">🏆 Registrar</button>
+      </div>
+      <button id="again" style="margin-top:10px">🎮 Jogar novamente</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
